@@ -13,15 +13,15 @@ dependencies = [
 
 [[package]]
 name = "allocator-api2"
-version = "0.2.21"
+version = "0.2.22"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "683d7910e743518b0e34f1186f92494becacb047c7b6bf616c96772180fef923"
+checksum = "57b212daf2e827b1ccdd778b7eb48ba433e58cb0e4f27b43cd6b7a608425a014"
 
 [[package]]
 name = "apalis"
-version = "1.2.0"
+version = "1.3.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "e1cb7bae899855cc8061713337c566c8ef1faac22c1eef94105c8825b12a8f03"
+checksum = "9c63df88b2c53bcea37364b56d8b1ddc836347e12a62f1165e7744790f1ff947"
 dependencies = [
  "apalis-core",
  "futures-util",
@@ -34,9 +34,9 @@ dependencies = [
 
 [[package]]
 name = "apalis-codec"
-version = "1.2.0"
+version = "1.3.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "c83ba913ee1b2a705787c385b2f270ed72e8c69f6544d004f40a82d164b2093c"
+checksum = "b556fac443c86a7bed8b8a2d660d1d08efb6de89ef45691551f7c67c140acf7a"
 dependencies = [
  "apalis-core",
  "bincode",
@@ -48,9 +48,9 @@ dependencies = [
 
 [[package]]
 name = "apalis-core"
-version = "1.2.0"
+version = "1.3.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "3a96aeab395a16930e64f8836af56ba5c20232a330f7e63032abccf397a39742"
+checksum = "a30f8d99e18cfa1e5928c8527ce583592cb8bfd9e0e8882744993c722c616398"
 dependencies = [
  "dashmap",
  "futures-channel",
@@ -71,7 +71,7 @@ dependencies = [
 
 [[package]]
 name = "apalis-sqlite"
-version = "1.2.0"
+version = "1.3.0"
 dependencies = [
  "apalis",
  "apalis-codec",
@@ -93,9 +93,9 @@ dependencies = [
 
 [[package]]
 name = "apalis-workflow"
-version = "1.2.0"
+version = "1.3.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "680da4ce30b205562f5896c3fab655020369f3063f0580aceb0a9e9e4ce70c1a"
+checksum = "a8043fbaaf7efd53948036f63a77646524af9acde4729d96a51959d743fadb50"
 dependencies = [
  "apalis-codec",
  "apalis-core",
@@ -334,9 +334,9 @@ checksum = "776dfebd015e2d8732c684a2c71003674ccb49457b539b9e82151ba38e96dd7c"
 
 [[package]]
 name = "cc"
-version = "1.11.3"
+version = "1.12.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "02f0e023adb368345ce0ca6cdfc0f24a06554468d0e8503e14a0841de79bfa69"
+checksum = "95e45cf2980b2d467be49a9ed942c9179b701063a7ca3d037de7ee9bd67f8d66"
 dependencies = [
  "find-msvc-tools",
  "shlex",
@@ -558,9 +558,9 @@ checksum = "da7c62ceae207dd37ea5b845da6a0696c799f85e97da1ab5b7910be3c1c80223"
 
 [[package]]
 name = "find-msvc-tools"
-version = "0.1.15"
+version = "0.1.16"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "1c66915cc5391097de7a2b0b972e8505aa33c0df401fd3a6811dbdb32881ba48"
+checksum = "3e44f110d1777dc6559a51e7d45083945ded4f1bf3305494350f693b6d20b9c8"
 
 [[package]]
 name = "fixedbitset"
@@ -1577,9 +1577,9 @@ checksum = "bbfa15b3dddfee50a0fff136974b3e1bde555604ba463834a7eb7deb6417705d"
 
 [[package]]
 name = "sha2"
-version = "0.11.1"
+version = "0.11.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "47d7069beb7d6ac7b9acd1039986e73443f24234f41074da099d6f994ac9ad19"
+checksum = "5b0e5c7d67bc53f435386b2130fdc900488c5703770f6d8a4633060e34288a27"
 dependencies = [
  "cfg-if",
  "cpufeatures",
