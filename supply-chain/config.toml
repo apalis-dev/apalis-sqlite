@@ -12,19 +12,19 @@ version = "1.1.5"
 criteria = "safe-to-run"
 
 [[exemptions.allocator-api2]]
-version = "0.2.21"
+version = "0.2.22"
 criteria = "safe-to-deploy"
 
 [[exemptions.apalis]]
-version = "1.2.0"
+version = "1.3.0"
 criteria = "safe-to-run"
 
 [[exemptions.apalis-codec]]
-version = "1.2.0"
+version = "1.3.0"
 criteria = "safe-to-deploy"
 
 [[exemptions.apalis-core]]
-version = "1.2.0"
+version = "1.3.0"
 criteria = "safe-to-deploy"
 
 [[exemptions.apalis-sqlite]]
@@ -32,7 +32,7 @@ version = "1.0.0-rc.2"
 criteria = "safe-to-deploy"
 
 [[exemptions.apalis-workflow]]
-version = "1.2.0"
+version = "1.3.0"
 criteria = "safe-to-run"
 
 [[exemptions.async-channel]]
@@ -120,7 +120,7 @@ version = "1.12.2"
 criteria = "safe-to-deploy"
 
 [[exemptions.cc]]
-version = "1.11.3"
+version = "1.12.0"
 criteria = "safe-to-deploy"
 
 [[exemptions.cfg-if]]
@@ -224,7 +224,7 @@ version = "2.5.0"
 criteria = "safe-to-deploy"
 
 [[exemptions.find-msvc-tools]]
-version = "0.1.15"
+version = "0.1.16"
 criteria = "safe-to-deploy"
 
 [[exemptions.fixedbitset]]
@@ -660,7 +660,7 @@ version = "1.0.1"
 criteria = "safe-to-deploy"
 
 [[exemptions.sha2]]
-version = "0.11.1"
+version = "0.11.2"
 criteria = "safe-to-deploy"
 
 [[exemptions.sharded-slab]]
