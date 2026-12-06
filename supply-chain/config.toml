@@ -48,7 +48,7 @@ version = "1.14.1"
 criteria = "safe-to-deploy"
 
 [[exemptions.async-fs]]
-version = "2.2.0"
+version = "2.3.0"
 criteria = "safe-to-deploy"
 
 [[exemptions.async-global-executor]]
@@ -68,7 +68,7 @@ version = "1.13.2"
 criteria = "safe-to-deploy"
 
 [[exemptions.async-task]]
-version = "4.7.1"
+version = "4.8.0"
 criteria = "safe-to-deploy"
 
 [[exemptions.atoi]]
@@ -112,7 +112,7 @@ version = "3.20.4"
 criteria = "safe-to-deploy"
 
 [[exemptions.byteorder]]
-version = "1.5.0"
+version = "1.5.1"
 criteria = "safe-to-deploy"
 
 [[exemptions.bytes]]
@@ -120,7 +120,7 @@ version = "1.12.2"
 criteria = "safe-to-deploy"
 
 [[exemptions.cc]]
-version = "1.12.0"
+version = "1.13.0"
 criteria = "safe-to-deploy"
 
 [[exemptions.cfg-if]]
@@ -224,7 +224,7 @@ version = "2.5.0"
 criteria = "safe-to-deploy"
 
 [[exemptions.find-msvc-tools]]
-version = "0.1.16"
+version = "0.1.17"
 criteria = "safe-to-deploy"
 
 [[exemptions.fixedbitset]]
@@ -280,7 +280,7 @@ version = "0.3.34"
 criteria = "safe-to-deploy"
 
 [[exemptions.futures-lite]]
-version = "2.6.1"
+version = "2.7.0"
 criteria = "safe-to-deploy"
 
 [[exemptions.futures-macro]]
@@ -456,7 +456,7 @@ version = "0.11.0"
 criteria = "safe-to-deploy"
 
 [[exemptions.memchr]]
-version = "2.8.3"
+version = "2.8.4"
 criteria = "safe-to-deploy"
 
 [[exemptions.mio]]
@@ -532,7 +532,7 @@ version = "1.2.0"
 criteria = "safe-to-deploy"
 
 [[exemptions.pin-project-lite]]
-version = "0.2.18"
+version = "0.2.19"
 criteria = "safe-to-deploy"
 
 [[exemptions.pin-utils]]
@@ -548,7 +548,7 @@ version = "0.3.34"
 criteria = "safe-to-deploy"
 
 [[exemptions.polling]]
-version = "3.11.0"
+version = "3.12.0"
 criteria = "safe-to-deploy"
 
 [[exemptions.potential_utf]]
@@ -604,7 +604,7 @@ version = "1.1.6"
 criteria = "safe-to-deploy"
 
 [[exemptions.rustls]]
-version = "0.23.46"
+version = "0.23.48"
 criteria = "safe-to-deploy"
 
 [[exemptions.rustls-pki-types]]
@@ -660,7 +660,7 @@ version = "1.0.1"
 criteria = "safe-to-deploy"
 
 [[exemptions.sha2]]
-version = "0.11.2"
+version = "0.11.3"
 criteria = "safe-to-deploy"
 
 [[exemptions.sharded-slab]]
@@ -736,7 +736,7 @@ version = "3.0.10"
 criteria = "safe-to-deploy"
 
 [[exemptions.sync_wrapper]]
-version = "1.0.2"
+version = "1.0.3"
 criteria = "safe-to-run"
 
 [[exemptions.synstructure]]
@@ -927,12 +927,20 @@ criteria = "safe-to-deploy"
 version = "0.2.1"
 criteria = "safe-to-deploy"
 
+[[exemptions.windows-link]]
+version = "0.101.0"
+criteria = "safe-to-deploy"
+
 [[exemptions.windows-sys]]
 version = "0.52.0"
 criteria = "safe-to-deploy"
 
 [[exemptions.windows-sys]]
 version = "0.61.2"
+criteria = "safe-to-deploy"
+
+[[exemptions.windows-sys]]
+version = "0.101.0"
 criteria = "safe-to-deploy"
 
 [[exemptions.windows-targets]]
