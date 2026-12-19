@@ -19,9 +19,9 @@ checksum = "57b212daf2e827b1ccdd778b7eb48ba433e58cb0e4f27b43cd6b7a608425a014"
 
 [[package]]
 name = "apalis"
-version = "1.3.0"
+version = "1.4.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "9c63df88b2c53bcea37364b56d8b1ddc836347e12a62f1165e7744790f1ff947"
+checksum = "ed535be047f355f54bd03fc2f298e4f5e9ea894b5237b4c3fc6208d523018374"
 dependencies = [
  "apalis-core",
  "futures-util",

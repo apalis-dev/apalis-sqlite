@@ -7,6 +7,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- *deps(deps)*: bump apalis from 1.3.0 to 1.4.0 ([#148](https://github.com/apalis-dev/apalis-sqlite/pull/148))
 - *deps(deps)*: bump apalis-workflow from 1.3.0 to 1.4.0 ([#145](https://github.com/apalis-dev/apalis-sqlite/pull/145))
 - *deps(deps)*: bump tracing-subscriber from 0.3.23 to 0.3.24 ([#143](https://github.com/apalis-dev/apalis-sqlite/pull/143))
 - *deps(deps)*: bump serde_json from 1.0.154 to 1.0.157 ([#140](https://github.com/apalis-dev/apalis-sqlite/pull/140))
