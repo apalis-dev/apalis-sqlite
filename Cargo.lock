@@ -93,9 +93,9 @@ dependencies = [
 
 [[package]]
 name = "apalis-workflow"
-version = "1.3.0"
+version = "1.4.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "a8043fbaaf7efd53948036f63a77646524af9acde4729d96a51959d743fadb50"
+checksum = "c7e48c9dafac7743647e9c9548d8339c23440427d31b2e146adc950b86392887"
 dependencies = [
  "apalis-codec",
  "apalis-core",
