@@ -109,6 +109,7 @@ use std::{
     pin::Pin,
     sync::Arc,
     task::{Context, Poll},
+    str::FromStr,
 };
 
 use crate::{
@@ -126,7 +127,7 @@ use futures::{
     ready,
 };
 use serde::{Serialize, de::DeserializeOwned};
-use sqlx::{Sqlite, SqlitePool, pool::PoolOptions, sqlite::SqliteOperation};
+use sqlx::{Sqlite, SqlitePool, pool::PoolOptions, sqlite::{SqliteOperation, SqliteConnectOptions}};
 
 /// An [`SqliteStorage`] interleaving with [`SharedFetcher`]
 pub type SharedSqliteStorage<Args> = Interleave<SqliteStorage<Args>, SharedFetcher>;
@@ -162,8 +163,16 @@ impl SqliteStorageFactory {
     /// Create a new shared Sqlite storage backend with the given database URL and pool options
     #[must_use]
     pub fn new_with_pool_options(url: &str, options: PoolOptions<Sqlite>) -> SqliteStorageFactory {
+        let connect_options = SqliteConnectOptions::from_str(url)
+            .expect("Failed to create parse datbase url");
+        Self::new_with_options(connect_options, options)
+    }
+
+    /// Create a new shared Sqlite storage backend with the given connection and pool options
+    #[must_use]
+    pub fn new_with_options(connect_options: SqliteConnectOptions, pool_options: PoolOptions<Sqlite>) -> SqliteStorageFactory {
         let (tx, rx) = mpsc::unbounded::<DbEvent>();
-        let pool = options
+        let pool = pool_options
             .after_connect(move |conn, _meta| {
                 let mut tx = tx.clone();
                 Box::pin(async move {
@@ -172,8 +181,7 @@ impl SqliteStorageFactory {
                     Ok(())
                 })
             })
-            .connect_lazy(url)
-            .expect("Failed to create Sqlite pool");
+            .connect_lazy_with(connect_options);
 
         let registry: Registry = Registry::default();
 
