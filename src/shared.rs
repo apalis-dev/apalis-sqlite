@@ -168,7 +168,7 @@ impl SqliteStorageFactory {
     #[must_use]
     pub fn new_with_pool_options(url: &str, options: PoolOptions<Sqlite>) -> SqliteStorageFactory {
         let connect_options =
-            SqliteConnectOptions::from_str(url).expect("Failed to create parse datbase url");
+            SqliteConnectOptions::from_str(url).expect("Failed to parse database url");
         Self::new_with_options(connect_options, options)
     }
 
