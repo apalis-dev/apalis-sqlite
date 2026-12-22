@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- feat: optionally create `SqliteConnectionFactory` with `SqliteConnectOptions` ([#150](https://github.com/apalis-dev/apalis-sqlite/pull/150))
+
 ## [1.4.0](https://github.com/apalis-dev/apalis-sqlite/releases/tag/v1.4.0)
 
 - *deps(deps)*: bump apalis from 1.3.0 to 1.4.0 ([#148](https://github.com/apalis-dev/apalis-sqlite/pull/148))
