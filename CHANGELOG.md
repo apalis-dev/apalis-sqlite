@@ -7,6 +7,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- *deps(deps)*: bump thiserror from 2.0.21 to 2.0.22 ([#151](https://github.com/apalis-dev/apalis-sqlite/pull/151))
 ## [1.4.0](https://github.com/apalis-dev/apalis-sqlite/releases/tag/v1.4.0)
 
 - *deps(deps)*: bump apalis from 1.3.0 to 1.4.0 ([#148](https://github.com/apalis-dev/apalis-sqlite/pull/148))
