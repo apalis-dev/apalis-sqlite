@@ -7,6 +7,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- *ci(deps)*: bump cargo-bins/cargo-binstall from 1.30.0 to 1.31.0 ([#153](https://github.com/apalis-dev/apalis-sqlite/pull/153))
 ## [1.4.0](https://github.com/apalis-dev/apalis-sqlite/releases/tag/v1.4.0)
 
 - *deps(deps)*: bump apalis from 1.3.0 to 1.4.0 ([#148](https://github.com/apalis-dev/apalis-sqlite/pull/148))
