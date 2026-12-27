@@ -52,3 +52,7 @@ audited_as = "1.1.1"
 [[unpublished.apalis-sqlite]]
 version = "1.4.0"
 audited_as = "1.2.0"
+
+[[unpublished.apalis-sqlite]]
+version = "1.5.0"
+audited_as = "1.4.0"
